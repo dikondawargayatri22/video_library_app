@@ -1,0 +1,30 @@
+/* App container */
+.App {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Header */
+.App-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Main video grid */
+.VideoGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+/* Footer */
+.App-footer {
+  text-align: center;
+  font-size: 0.9em;
+  color: rgba(255, 255, 255, 0.6);
+}
